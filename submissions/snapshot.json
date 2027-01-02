@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2027-01-02T15:53:00Z",
+  "generated_at": "2027-01-02T16:02:34Z",
   "installation_id": "00382335-76a7-4eaa-9a64-e956e1db3781",
   "integrity_flags": [],
-  "log_head_hash": "ea863c54ac45968bf85d8c0bcc97c496bd2f797f0358911964dbf5f11d0fb548",
-  "log_head_seq": 155,
-  "previous_commit": "82858f6ee000a0a0e601469de497263615af6700",
-  "previous_snapshot_hash": "a8a31d0836a4359901bfd01f93a257ff7fc68b91c1b8b1689bbafef7e10fdcb9",
+  "log_head_hash": "20d1b2cd6fcd8f5d97de1085f0b225ab30490ed410508ae0ba7b11f4b4348108",
+  "log_head_seq": 157,
+  "previous_commit": "82d0367f9f856c15478209b9a4750b759a23dfa4",
+  "previous_snapshot_hash": "8e7d7655ffed287a77a871eeada10bde09de779b69b53586ce21fa69bc069bf3",
   "sealed_count": 10,
   "sealed_head_sha256": "06e15251c03ff7f942bbfd3c3ccb03011e3a29ed4fc416b8746f6f6fd6388c28",
-  "snapshot_id": "4b4135d7-5901-407a-9a1b-5403be61854f",
+  "snapshot_id": "ec1aa662-ca59-4d02-ab64-0c33bc7e92ee",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -638,9 +638,12 @@
           },
           {
             "activity_id": "d5-first-commit",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 4,
+              "score": 4
+            },
+            "passed": true
           },
           {
             "activity_id": "d5-fix-keyerror",
@@ -736,7 +739,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 7,
+        "activities_passed": 8,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d05-lists-and-git"
@@ -3108,7 +3111,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 312
+    "xp_total": 319
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
